@@ -15,6 +15,7 @@
 <li> MoskitoIdealFluid</li>
 <li> MoskitoIdealGas</li>
 </ul>
+</ul>
 <li> link:https://github.com/kit-agw/moskito/wiki/Example-page[Example page] </li>
 </ul>
 </details>
