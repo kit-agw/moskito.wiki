@@ -1,9 +1,9 @@
 Moskito
 
-* Kernels
+* [Kernels](https://github.com/kit-agw/moskito/wiki/Kernels)
   * [MoskitoCMass](https://github.com/kit-agw/moskito/wiki/MoskitoCMass)
-  * [MoskitoIMass](http://github.com)
-  * [MoskitoMomentum](http://github.com)
+  * [MoskitoIMass](https://github.com/kit-agw/moskito/wiki/MoskitoIMass)
+  * [MoskitoMomentum](https://github.com/kit-agw/moskito/wiki/MoskitoMomentum)
 * UserObjetcs
   * MoskitoEOS
   * MoskitoEOSIdealFluid
