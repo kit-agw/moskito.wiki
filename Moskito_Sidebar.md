@@ -23,6 +23,6 @@
 </ul>
 </ul>
 <ul>
-<li> Or leave it empty and use the (https://github.com/<Username>/<Project Name>/wiki/<FirstPageName>) </li>
+<li> Or leave it empty and use the [<FirstPageName>](https://github.com/<Username>/<Project Name>/wiki/<FirstPageName>) </li>
 </ul>
 </details>
