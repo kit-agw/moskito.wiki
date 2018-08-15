@@ -16,6 +16,6 @@
 <li> MoskitoIdealGas</li>
 </ul>
 </ul>
-<li> link:https://github.com/kit-agw/moskito/wiki/Example-page[Example page] </li>
+<li> [I'm an inline-style link](https://www.google.com) </li>
 </ul>
 </details>
