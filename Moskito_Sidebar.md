@@ -17,6 +17,7 @@
 </ul>
 </ul>
 <ul>
-<li> [I'm an inline-style link](https://www.google.com) </li>
+<li> 
+Or leave it empty and use the [https://www.google.com] </li>
 </ul>
 </details>
