@@ -15,6 +15,6 @@
 <li> MoskitoIdealFluid</li>
 <li> MoskitoIdealGas</li>
 </ul>
-<li> Example page</li>
+<li> [Example page](URL_to_wiki)</li>
 </ul>
 </details>
