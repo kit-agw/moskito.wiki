@@ -17,7 +17,6 @@
 </ul>
 </ul>
 <ul>
-<li> 
-Or leave it empty and use the [https://www.google.com] </li>
+<li> Or leave it empty and use the [https://www.google.com] </li>
 </ul>
 </details>
