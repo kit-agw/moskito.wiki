@@ -1,5 +1,5 @@
 * [MoskitoCMass](https://github.com/kit-agw/moskito/wiki/MoskitoCMass)
 
-* [MoskitoIMass](http://github.com)
+* [MoskitoIMass](https://github.com/kit-agw/moskito/wiki/MoskitoIMass)
 
-* [MoskitoMomentum](http://github.com)
+* [MoskitoMomentum](https://github.com/kit-agw/moskito/wiki/MoskitoMomentum)
