@@ -3,11 +3,10 @@ Moskito
 + [Userobjects](https://github.com/<Username>/<Project Name>/wiki/<SecondPageName>)
 + [<ThirdPageName>](https://github.com/<Username>/<Project Name>/wiki/<ThirdPageName>)
 
-1. Item 1
-2. Item 2
-3. Item 3
-   * Item 3a
-   * Item 3b
+* Item 1
+* Item 2
+  * [GitHub](http://github.com)
+  * Item 2b
 
 <details>
 <summary>Moskito</summary>
