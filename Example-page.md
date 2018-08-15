@@ -5,9 +5,9 @@
 
 **Part:** Kernel, UserObjects, Materials, ...
 
-**Literature:**
+**Literature:** Name the used literature
 
-**Physics:**
+**Physics:** Describe the physics used
 
 **Inheritage:** Name the transfered parameters
 
