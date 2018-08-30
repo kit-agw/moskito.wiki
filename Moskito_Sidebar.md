@@ -1,11 +1,8 @@
 Moskito
 
-* [Kernels](https://github.com/kit-agw/moskito/wiki/Kernels)
-  * [MoskitoCMass](https://github.com/kit-agw/moskito/wiki/MoskitoCMass)
-  * [MoskitoIMass](https://github.com/kit-agw/moskito/wiki/MoskitoIMass)
-  * [MoskitoMomentum](https://github.com/kit-agw/moskito/wiki/MoskitoMomentum)
-* UserObjetcs
-  * MoskitoEOS
-  * MoskitoEOSIdealFluid
-  * MoskitoEOSIdealGas
-* [Example Page](https://github.com/kit-agw/moskito/wiki/Example-page)
+* [Who to contribute](https://github.com/kit-agw/moskito/wiki/Kernels)
+* [Getting Started](https://github.com/kit-agw/moskito/wiki/MoskitoCMass)
+* [Documentation](https://github.com/kit-agw/moskito/wiki/MoskitoIMass)
+* [GitHub](https://github.com/kit-agw/moskito/wiki/MoskitoMomentum)
+
+* [Contact](https://github.com/kit-agw/moskito/wiki/Example-page)
