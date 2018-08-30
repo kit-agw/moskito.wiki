@@ -4,4 +4,4 @@ Moskito
 * [Getting Started](https://github.com/kit-agw/moskito/wiki/MoskitoCMass)
 * [Documentation](https://github.com/kit-agw/moskito/wiki/Documentation)
 * [GitHub](https://github.com/kit-agw/moskito/wiki/MoskitoMomentum)
-* [Contact]()
+* [Contact](https://github.com/kit-agw/moskito/wiki/Contact)
