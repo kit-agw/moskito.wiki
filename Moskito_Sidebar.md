@@ -1,4 +1,4 @@
-Moskito
+# Moskito
 
 [How to contribute](https://github.com/kit-agw/moskito/wiki/How-to-contribute)
 
