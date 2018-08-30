@@ -8,9 +8,9 @@ to reach those guys, write an e-Mail to: sebastian.held@kit.edu -or- fabian.nits
 
 ***
 During the day, you find as at:
-* KIT - Campus Süd
-* AGW - Geothermie
-* Adenauerring 20b
-* 76131 Karlsruhe
-* Germany
+KIT/Campus Süd - 
+AGW/Geothermie - 
+Adenauerring 20b - 
+76131 Karlsruhe - 
+Germany
 
