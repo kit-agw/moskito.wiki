@@ -4,19 +4,13 @@ To contact him write an e-Mail to: maziar.gholamikorzani@kit.edu
 
 Maziar is accompabied by Sebastian Held and Fabian Nitschke
 
-You can reach them by writing an e-Mail to: sebastian.held@kit.edu, fabian.nitschke@kit.edu
+to reach those guys, write an e-Mail to: sebastian.held@kit.edu -or- fabian.nitschke@kit.edu
 
 ***
-
-We work at:
-
-KIT - Campus Süd
-
-AGW - Geothermie
-
-Adenauerring 20b
-
-76131 Karlsruhe
-
-Germany
+During the day, you find as at:
+* KIT - Campus Süd
+* AGW - Geothermie
+* Adenauerring 20b
+* 76131 Karlsruhe
+* Germany
 
