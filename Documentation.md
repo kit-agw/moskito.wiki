@@ -10,4 +10,4 @@ DiracKernels
 
 Auxkernels
 
-* [Examplary page](https://github.com/kit-agw/moskito/wiki/Example-page)
+[Examplary page](https://github.com/kit-agw/moskito/wiki/Example-page)
