@@ -2,7 +2,7 @@
 
 [How to contribute](https://github.com/kit-agw/moskito/wiki/How-to-contribute)
 
-[Installation](https://github.com/kit-agw/moskito/wiki/Under-Construction)
+[Installation](https://github.com/kit-agw/moskito/wiki/Installation)
 
 [Documentation](https://github.com/kit-agw/moskito/wiki/Documentation)
 
