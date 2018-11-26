@@ -1,3 +1,5 @@
+### Install Moskito
+
 Clone Moskito and Tiger form Github repository
 
 `git clone --recurse-submodules https://github.com/kit-agw/moskito.git`
@@ -6,7 +8,9 @@ Compile it out of Moskito directory
 
 `make –j4`
 
-Adding peacock to your Moose directory 
+### Adding peacock 
+
+Go to your Moose directory 
 
 type: `pwd` --> Path of peacock
 
