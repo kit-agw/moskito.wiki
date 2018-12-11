@@ -8,6 +8,16 @@ Compile it out of Moskito directory
 
 `make –j4`
 
+
+### Some Github commands
+
+Check branch status
+
+ `git status`
+
+
+
+
 ### Adding peacock 
 
 Go to your Moose directory 
