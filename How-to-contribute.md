@@ -40,7 +40,7 @@ It is the main branch and is a protected branch. Only merge requests is allowed.
 
  `git status` Check branch status
 
- `git pull` Fetch from and integrate with repository or local branch
+ `git pull origin {branch name}` Fetch from and integrate with repository or local branch
 
  `git add .` Add file contents to the index; the . meaning all files
 
