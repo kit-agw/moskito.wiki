@@ -1,5 +1,5 @@
-[Viscosity Smith](https://github.com/kit-agw/moskito/wiki/ViscositySmith)
+[Smith Viscosity](https://github.com/kit-agw/moskito/wiki/ViscositySmith)
 
-[Viscosity Constant](https://github.com/kit-agw/moskito/wiki/ViscosityConstant)
+[Constant Viscosity](https://github.com/kit-agw/moskito/wiki/ViscosityConstant)
 
-[Viscosity 2-Phase](https://github.com/kit-agw/moskito/wiki/Viscosity2P)
+[2-Phase Viscosity](https://github.com/kit-agw/moskito/wiki/Viscosity2P)
