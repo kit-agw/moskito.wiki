@@ -1,8 +1,8 @@
 Kernels
 
-User Objects
-
 Materials
+
+User Objects
 
 Boundary Conditions
 
