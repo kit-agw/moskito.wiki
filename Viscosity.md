@@ -2,4 +2,4 @@
 
 [Viscosity Constant](https://github.com/kit-agw/moskito/wiki/ViscosityConstant)
 
-[Viscosity Constant](https://github.com/kit-agw/moskito/wiki/Viscosity2P)
+[Viscosity 2-Phase](https://github.com/kit-agw/moskito/wiki/Viscosity2P)
