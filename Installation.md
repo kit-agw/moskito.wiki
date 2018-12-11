@@ -11,13 +11,17 @@ Compile it out of Moskito directory
 
 ### Some Github commands
 
-Check branch status
 
- `git status`
 
-Change to e.g. develop branch
+ `git status` Check branch status
 
- `git checkout develop`
+ `git checkout develop` Change to e.g. develop branch
+
+ `git pull` Fetch from and integrate with repository or local branch
+
+ `git add .` Add file contents to the index; the . meaning all files
+
+ `git checkout -b feature-HK_final develop` Create feature e.g. -HK_final and send it to develop branch
 
 
 ### Adding peacock 
