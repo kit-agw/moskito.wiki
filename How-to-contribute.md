@@ -35,3 +35,13 @@ It’s the parent of feature branches and has the master as the parent. It is a 
 
 ## Master
 It is the main branch and is a protected branch. Only merge requests is allowed. It is always the stable version of the code and contains all the history of the project. Each time the develop branch reach the stability defined, it’s merged in the master branch.
+
+## Further Github commands
+
+ `git status` Check branch status
+
+ `git pull` Fetch from and integrate with repository or local branch
+
+ `git add .` Add file contents to the index; the . meaning all files
+
+
