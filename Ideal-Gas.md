@@ -11,6 +11,6 @@
 
 **Equations:** `rho = p * M / (R * T)`
 
-**Arguments:** Molar mass 
+**Arguments:** Molar mass
 
 **Author:** Maziar
