@@ -1,13 +1,7 @@
-Kernels
+[Drift Flux](https://github.com/kit-agw/moskito/wiki/Drift-Flux)
 
-Materials
+[EOS](https://github.com/kit-agw/moskito/wiki/EOS)
 
-User Objects
-
-Boundary Conditions
-
-DiracKernels
-
-Auxkernels
+[Viscosity calculation](https://github.com/kit-agw/moskito/wiki/Viscosity)
 
 [Examplary page](https://github.com/kit-agw/moskito/wiki/Example-page)
