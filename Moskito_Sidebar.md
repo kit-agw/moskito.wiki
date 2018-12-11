@@ -6,4 +6,6 @@
 
 [Documentation](https://github.com/kit-agw/moskito/wiki/Documentation)
 
+[User Manual] (https://github.com/kit-agw/moskito/wiki/Manual)
+
 [Contact](https://github.com/kit-agw/moskito/wiki/Contact)
