@@ -3,7 +3,8 @@
 Moose Application: MOSKITO - Multiphysics cOupled Simulator toolKIT for wellbOres
 (developed by Maziar Gholami Korzani)
 
-Literature: A. Hasan, C. Kabir and M. Sayarpour (2010): Simplified two-phase flow modeling in wellbores; Journal of Petroleum Science and Engineering, 72, 42-49 --- A. Hasan and C. Kabir (2010): Modeling two-phase fluid and heat flows in geothermal wells; Journal of Petroleum Science and Engineering, 71, 77-86  
+Literature: `1.` A. Hasan, C. Kabir and M. Sayarpour (2010): Simplified two-phase flow modeling in wellbores; Journal of Petroleum Science and Engineering, 72, 42-49 
+2. A. Hasan and C. Kabir (2010): Modeling two-phase fluid and heat flows in geothermal wells; Journal of Petroleum Science and Engineering, 71, 77-86  
 
 Physics: Determination of flow pattern depending on `v_m`, `rho_g`, `rho_l`, `surf_tension`, `well_diameter`, `well_inclination` and `friction`. After flow pattern in known void fraction is calculation using the adjusted flow parameters
 
