@@ -15,7 +15,9 @@ Check branch status
 
  `git status`
 
+Change to e.g. develop branch
 
+ `git checkout develop`
 
 
 ### Adding peacock 
