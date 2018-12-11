@@ -5,14 +5,10 @@ Moose Application: MOSKITO - Multiphysics cOupled Simulator toolKIT for wellbOre
 
 Literature: A. Hasan, C. Kabir and M. Sayarpour (2010): Simplified two-phase flow modeling in wellbores; Journal of Petroleum Science and Engineering, 72, 42-49 --- A. Hasan and C. Kabir (2010): Modeling two-phase fluid and heat flows in geothermal wells; Journal of Petroleum Science and Engineering, 71, 77-86  
 
-Physics: Determination of flow pattern depending on `v_m`, 
+Physics: Determination of flow pattern depending on `v_m`, `rho_g`, `rho_l`, `surf_tension`, `well_diameter`, `well_inclination` and `friction`. After flow pattern in known void fraction is calculation using the adjusted flow parameters
 
-Inheritage: Name the transfered parameters
+Return: Void fraction `vfrac`, drift velocity `v_d`,  flow_type_c0 `C0`, Flow pattern as int value `Flow_pattern`
 
-Return: Name the parameters the objects calcualtes
+Input: Surface tension of the liquid phase
 
-Equations: Describe the mathematical equations calculated in the object
-
-Arguments: Describe all input arguments including the default values (if existing)
-
-Author: Please name the author of each wikipage to know, who I have to blame for ;-)
+Author: Sebastian 
