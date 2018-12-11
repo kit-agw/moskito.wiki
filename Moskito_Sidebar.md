@@ -6,6 +6,4 @@
 
 [Documentation](https://github.com/kit-agw/moskito/wiki/Documentation)
 
-[GitHub](https://github.com/kit-agw/moskito/wiki/Under-Construction)
-
 [Contact](https://github.com/kit-agw/moskito/wiki/Contact)
