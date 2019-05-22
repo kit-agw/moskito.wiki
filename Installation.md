@@ -15,9 +15,11 @@ Compile it out of Moskito directory
 
  `git pull` Fetch from and integrate with repository or local branch
 
- `git add .` Add file contents to the index; the . meaning all files
+ `git add .` Add file contents to the index; the . meaning all files; also individual files can be added
 
+ `git commit` Tell github, which files to push
 
+ `git push origin <<branch>> Push the files to special branch
 
 ### Adding peacock 
 
