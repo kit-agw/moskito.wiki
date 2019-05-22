@@ -19,7 +19,7 @@ Compile it out of Moskito directory
 
  `git commit` Tell github, which files to push
 
- `git push origin <<branch>> Push the files to special branch
+ `git push origin <<branch>>` Push the files to special branch
 
 ### Adding peacock 
 
