@@ -2,7 +2,7 @@
 
 Clone Moskito and Tiger form Github repository
 
-`git clone --recurse-submodules https://github.com/kit-agw/moskito.git`
+`git clone`
 
 Compile it out of Moskito directory
 
