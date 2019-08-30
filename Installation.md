@@ -8,6 +8,10 @@ Compile it out of Moskito directory
 
 `make –j4`
 
+Run test cases
+
+`./run_tests -j4`
+
 
 ### Some Github commands
 
