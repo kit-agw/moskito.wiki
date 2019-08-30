@@ -2,7 +2,7 @@
 
 Clone Moskito and Tiger form Github repository
 
-`git clone`
+`git clone https://github.com/kit-agw/moskito.git`
 
 Compile it out of Moskito directory
 
